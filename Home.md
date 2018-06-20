@@ -1,1 +1,3 @@
-Welcome to the Sejong-Junggo-Web wiki!
+세종 중고 웹 위키.
+세종대학교 웹 프로그래밍 팀 팀로젝트.
+실제 서버 제공: http://khgkjg12.iptime.org:8999 (6월 31일 까지)
